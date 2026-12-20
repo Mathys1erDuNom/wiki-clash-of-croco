@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wiki Clash of Croco</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#accueil">🐊 Wiki Clash of Croco</a>
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#batiments">Bâtiments</a>
+      <a href="#troupes">Troupes</a>
+      <a href="#progression">Progression</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="page">
+      <h1>Clash of Croco</h1>
+    
+      <h2>Le principe</h2>
+      <ol class="steps">
+        <li><strong>Construis</strong> des mines et des élevages pour produire des ressources, des casernes pour former des troupes et des défenses pour protéger ton village.</li>
+        <li><strong>Forme</strong> ton armée dans les casernes. Elle occupe des <em>places</em> dans les camps des troupes : plus tu as de camps, plus ton armée peut être grande.</li>
+        <li><strong>Attaque</strong> une cible : une base gobeline, une base bot que tu trouves en recherchant (elle se repose 4 h après une attaque), ou la base d'un vrai joueur. Tes troupes avancent, détruisent les défenses et les bâtiments. Tu gagnes le butin des bâtiments détruits. Chez un vrai joueur, tu peux aussi voler jusqu'à 50 % de chaque ressource en stock ; sa base est ensuite protégée pendant 6 h et ne peut plus être attaquée pendant ce temps.</li>
+        <li><strong>Améliore</strong> tes bâtiments et tes troupes. Le laboratoire débloque les niveaux supérieurs des troupes.</li>
+      </ol>
+
+      <h2>Les ressources</h2>
+      <ul class="cards-inline">
+        <li><span class="dot gold"></span><strong>Or</strong> : construction des bâtiments, améliorations, défenses.</li>
+        <li><span class="dot chicken"></span><strong>Poulets</strong> : formation des troupes et de nombreuses améliorations.</li>
+        <li><span class="dot emerald"></span><strong>Émeraudes</strong> : rares, débloquent les troupes de la caserne des ombres (Hutte du Chef niveau 5).</li>
+      </ul>
+
+      <h2>La clé du jeu : la Hutte du Chef</h2>
+      <p>Le niveau de la <strong>Hutte du Chef</strong> (1 à 5) décide de tout : quels bâtiments tu peux construire,
+        combien tu peux en avoir, et jusqu'à quel niveau ils peuvent monter. Améliorer la Hutte est donc le premier
+        objectif. Les détails par niveau sont dans l'onglet <a href="#progression">Progression</a>.</p>
+
+      <h2>Comment lire ce wiki</h2>
+      <ul>
+        <li><a href="#batiments">Bâtiments</a> : rôle, niveaux, coûts, temps de construction, effets.</li>
+        <li><a href="#troupes">Troupes</a> : statistiques, déblocage, formation, améliorations.</li>
+        <li><a href="#progression">Progression</a> : ce qui est disponible à chaque niveau de Hutte du Chef.</li>
+      </ul>
+     
+    </section>
+
+    <section id="batiments" class="page" hidden>
+      <h1>Bâtiments</h1>
+      <p class="lead">Clique sur un bâtiment pour voir ses niveaux. « Hutte requise » est le niveau de la Hutte du Chef nécessaire pour le construire.</p>
+      <div id="buildings"></div>
+    </section>
+
+    <section id="troupes" class="page" hidden>
+      <h1>Troupes</h1>
+      <p class="lead">Les troupes sont formées dans une caserne. Certaines doivent être débloquées une fois (coût et temps),
+        puis les niveaux se débloquent avec le laboratoire. « Places » indique la place prise dans le camp.</p>
+      <div id="troops"></div>
+    </section>
+
+    <section id="progression" class="page" hidden>
+      <h1>Progression par niveau de Hutte du Chef</h1>
+      <p class="lead">Ce tableau montre ce que tu peux faire à chaque niveau de la Hutte du Chef.</p>
+      <h2>Ce qui se débloque à chaque niveau</h2>
+      <div id="unlocks"></div>
+      <h2>Bâtiments : nombre × niveau maximum</h2>
+      <div id="buildingTable"></div>
+      <h2>Troupes : disponibles et niveau maximum</h2>
+      <div id="troopTable"></div>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
