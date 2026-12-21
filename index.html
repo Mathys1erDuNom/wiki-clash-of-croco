@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Wiki Clash of Croco</title>
-  <link rel="stylesheet" href="style.css">
+  <script>document.write(`<link rel="stylesheet" href="style.css?v=${Date.now()}">`);</script>
 </head>
 <body>
   <header class="top">
@@ -75,7 +75,10 @@
     </section>
   </main>
 
-  <script src="data.js"></script>
-  <script src="app.js"></script>
+  <script>
+    // Ajoute un numéro unique à chaque chargement : le navigateur ne garde pas l'ancienne version en cache.
+    const v = Date.now();
+    document.write(`<script src="data.js?v=${v}"><\/script><script src="app.js?v=${v}"><\/script>`);
+  </script>
 </body>
 </html>
