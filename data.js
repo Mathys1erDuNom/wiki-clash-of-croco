@@ -163,8 +163,7 @@ window.GAME = {
     },
     {
      "cost": {
-      "gold": 2500,
-      "chicken": 300
+      "gold": 2500
      },
      "sec": 7200,
      "hp": 950,
@@ -173,8 +172,7 @@ window.GAME = {
     },
     {
      "cost": {
-      "gold": 4000,
-      "chicken": 1000
+      "gold": 4000
      },
      "sec": 14400,
      "hp": 1200,
@@ -248,69 +246,6 @@ window.GAME = {
    "levels": [
     {
      "cost": {
-      "gold": 150
-     },
-     "sec": 30,
-     "hp": 900,
-     "store": 1000
-    },
-    {
-     "cost": {
-      "gold": 600
-     },
-     "sec": 90,
-     "hp": 1400,
-     "store": 2500
-    },
-    {
-     "cost": {
-      "gold": 1800
-     },
-     "sec": 180,
-     "hp": 2000,
-     "store": 5000
-    },
-    {
-     "cost": {
-      "gold": 4000
-     },
-     "sec": 360,
-     "hp": 2600,
-     "store": 10000
-    },
-    {
-     "cost": {
-      "gold": 10000
-     },
-     "sec": 720,
-     "hp": 3300,
-     "store": 20000
-    }
-   ]
-  },
-  "chickenStore": {
-   "name": "Réserve de poulets",
-   "size": 2,
-   "max": 3,
-   "maxByHut": [
-    1,
-    2,
-    3,
-    4,
-    4
-   ],
-   "maxLevelByHut": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "store": "chicken",
-   "loot": true,
-   "levels": [
-    {
-     "cost": {
       "chicken": 150
      },
      "sec": 30,
@@ -344,6 +279,69 @@ window.GAME = {
     {
      "cost": {
       "chicken": 10000
+     },
+     "sec": 720,
+     "hp": 3300,
+     "store": 20000
+    }
+   ]
+  },
+  "chickenStore": {
+   "name": "Réserve de poulets",
+   "size": 2,
+   "max": 3,
+   "maxByHut": [
+    1,
+    2,
+    3,
+    4,
+    4
+   ],
+   "maxLevelByHut": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "store": "chicken",
+   "loot": true,
+   "levels": [
+    {
+     "cost": {
+      "gold": 150
+     },
+     "sec": 30,
+     "hp": 900,
+     "store": 1000
+    },
+    {
+     "cost": {
+      "gold": 600
+     },
+     "sec": 90,
+     "hp": 1400,
+     "store": 2500
+    },
+    {
+     "cost": {
+      "gold": 1800
+     },
+     "sec": 180,
+     "hp": 2000,
+     "store": 5000
+    },
+    {
+     "cost": {
+      "gold": 4000
+     },
+     "sec": 360,
+     "hp": 2600,
+     "store": 10000
+    },
+    {
+     "cost": {
+      "gold": 10000
      },
      "sec": 720,
      "hp": 3300,
@@ -878,8 +876,7 @@ window.GAME = {
    "levels": [
     {
      "cost": {
-      "gold": 1000,
-      "chicken": 100
+      "gold": 1000
      },
      "sec": 300,
      "hp": 650,
@@ -888,8 +885,7 @@ window.GAME = {
     },
     {
      "cost": {
-      "gold": 1500,
-      "chicken": 300
+      "gold": 1500
      },
      "sec": 900,
      "hp": 900,
@@ -898,8 +894,7 @@ window.GAME = {
     },
     {
      "cost": {
-      "gold": 2500,
-      "chicken": 700
+      "gold": 2500
      },
      "sec": 3600,
      "hp": 1150,
@@ -908,8 +903,7 @@ window.GAME = {
     },
     {
      "cost": {
-      "gold": 5000,
-      "chicken": 1200
+      "gold": 5000
      },
      "sec": 7200,
      "hp": 1400,
@@ -918,8 +912,7 @@ window.GAME = {
     },
     {
      "cost": {
-      "gold": 11000,
-      "chicken": 2000
+      "gold": 11000
      },
      "sec": 14400,
      "hp": 1700,
@@ -953,8 +946,7 @@ window.GAME = {
    "levels": [
     {
      "cost": {
-      "gold": 1200,
-      "chicken": 150
+      "gold": 1200
      },
      "sec": 60,
      "hp": 900,
@@ -963,8 +955,7 @@ window.GAME = {
     },
     {
      "cost": {
-      "gold": 3100,
-      "chicken": 400
+      "gold": 3100
      },
      "sec": 150,
      "hp": 1250,
@@ -973,8 +964,7 @@ window.GAME = {
     },
     {
      "cost": {
-      "gold": 2600,
-      "chicken": 900
+      "gold": 2600
      },
      "sec": 300,
      "hp": 1600,
