@@ -964,7 +964,7 @@ window.GAME = {
     },
     {
      "cost": {
-      "gold": 2600
+      "gold": 5200
      },
      "sec": 300,
      "hp": 1600,
